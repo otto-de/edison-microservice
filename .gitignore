@@ -33,3 +33,5 @@ dist/
 *.tgz
 .env
 .env.local
+
+# open-codebase-index (local index, never commit)
