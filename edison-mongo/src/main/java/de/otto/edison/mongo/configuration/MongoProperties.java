@@ -429,13 +429,13 @@ public class MongoProperties {
         /**
          * Maximum life time for a pooled connection.
          */
-        @Min(1)
-        private int maxLifeTime = 100000;
+        @Min(0)
+        private int maxLifeTime = 300000;
         /**
          * Maximum idle time for a pooled connection.
          */
-        @Min(1)
-        private int maxIdleTime = 10000;
+        @Min(0)
+        private int maxIdleTime = 60000;
 
         public int getMaxSize() {
             return maxSize;

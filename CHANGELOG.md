@@ -1,5 +1,7 @@
 # Release Notes
 
+* **[mongo]**: Increase connection pool maxLifeTime and maxIdleTime to avoid connection recycling issues with MongoDB Atlas. The new defaults are 300000 ms (5 minutes) for maxLifeTime and 60000 ms (1 minute) for maxIdleTime.
+
 ## 4.2.0
 * **[all]**: Update to Spring Boot 4.2.0
 
