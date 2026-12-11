@@ -4,7 +4,7 @@ jcip-annotations = "1.0"
 togglz = "4.6.4"
 edison-hal = "3.0.0"
 validator-collection = "2.2.0"
-aws-sdk = "2.59.16"
+aws-sdk = "2.60.1"
 mockserver = "9.4.1"
 jacoco = "0.8.13"
 
