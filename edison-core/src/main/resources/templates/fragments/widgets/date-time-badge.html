@@ -10,13 +10,13 @@
                duration=${parsed != null} ? ${T(de.otto.edison.util.DateTimeUtil).formatDurationSince(parsed.toInstant())} : ''">
     <div th:text="${parsed != null} ? ${formatted} : ${dateTime}"></div>
 
-    <div class="badge text-bg-secondary"
-         th:if="${parsed != null}"
+    <div th:if="${parsed != null}"
          th:text="${offset == 'Z' ? 'UTC +00:00' : 'UTC ' + offset}">
     </div>
 
-    <div th:if="${parsed != null}"
-         th:text="${duration == '0s'} ? '(now)' : '(' + ${duration} + ' ago)'">
+    <div class="badge text-bg-secondary"
+         th:if="${parsed != null}"
+         th:text="${duration == '0s'} ? 'now' : ${duration} + ' ago'">
     </div>
 </div>
 
