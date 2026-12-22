@@ -22,6 +22,9 @@ updates:
       # Ignore Spring Boot > 3
       - dependency-name: "org.springframework.boot:*"
         versions: [ ">= 4.0.0" ]
+      # Spring Boot Gradle plugin (plugin id has no group:artifact form)
+      - dependency-name: "org.springframework.boot"
+        versions: [ ">= 4.0.0" ]
       # Ignore Spring Framework > 6
       - dependency-name: "org.springframework:*"
         versions: [ ">= 7.0.0" ]
