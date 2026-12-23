@@ -1,6 +1,10 @@
 # Release Notes
 
+## 4.2.1
+* **[all]**: Update to Spring Boot 4.2.1
 * **[mongo]**: Increase connection pool maxLifeTime and maxIdleTime to avoid connection recycling issues with MongoDB Atlas. The new defaults are 300000 ms (5 minutes) for maxLifeTime and 60000 ms (1 minute) for maxIdleTime.
+* **[core]**: Update Bootstrap to 5.3.9 and Bootstrap Icons to 1.13.2; add subresource integrity hashes for the Bootstrap JS bundle and jQuery
+* **[core]**: Date-time widget shows the UTC offset as plain text and the relative time (e.g. `5m ago`) as a badge
 
 ## 4.2.0
 * **[all]**: Update to Spring Boot 4.2.0
